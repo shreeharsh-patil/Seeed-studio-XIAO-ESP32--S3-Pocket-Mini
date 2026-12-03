@@ -201,6 +201,9 @@ The XIAO board variant enables **SoftAP provisioning** and has **BluFi disabled*
 
 These actions describe the current board integration. Optional wake-word builds require additional testing and are **off by default**.
 
+> [!NOTE]
+> The [most recent XIAO firmware preview workflow](https://github.com/shreeharsh-patil/Seeed-studio-XIAO-ESP32--S3-Pocket-Mini/actions/runs/37941081313) built the board-specific firmware and verified the artifact checksums, but its release job failed. The local build steps are the fallback; the workflow is not evidence of a downloadable preview or physical-board acceptance.
+
 ## ✅ Testing and limitations
 
 The repository includes host-side tests for audio behavior and OTA safety:
